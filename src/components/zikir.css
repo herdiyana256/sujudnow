@@ -1,0 +1,118 @@
+.zikir-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    max-width: 100%;
+    overflow-x: auto; /* Memungkinkan scroll horizontal untuk perangkat kecil */
+  }
+  
+  .zikir-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden; /* Agar border-radius berfungsi */
+  }
+  
+  .zikir-table th, .zikir-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+  }
+  
+  .zikir-table th {
+    background-color: #4CAF50; /* Hijau untuk header */
+    color: white;
+  }
+  
+  .zikir-table tr:nth-child(even) {
+    background-color: #f2f2f2; /* Warna latar belakang baris genap */
+  }
+  
+  .zikir-table tr:nth-child(odd) {
+    background-color: #ffffff; /* Warna latar belakang baris ganjil */
+  }
+  
+  .zikir-table tr:hover {
+    background-color: #e1f5fe; /* Warna latar belakang saat hover */
+  }
+  
+  .zikir-table h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+  
+  .overview-card {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .overview-card h2 {
+    color: #4CAF50; /* Warna hijau untuk judul card */
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .overview-card p {
+    color: #555;
+    line-height: 1.6;
+  }
+  
+  /* Responsif untuk tablet */
+  @media (max-width: 768px) {
+    .zikir-table th, .zikir-table td {
+      padding: 10px;
+      font-size: 13px;
+    }
+  
+    .zikir-table {
+      font-size: 13px;
+    }
+  }
+  
+  /* Responsif untuk smartphone */
+  @media (max-width: 480px) {
+    .zikir-table {
+      display: block;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch; /* Untuk smooth scrolling pada perangkat iOS */
+    }
+  
+    .zikir-table th, .zikir-table td {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+    }
+  
+    .zikir-table td {
+      text-align: right;
+      position: relative;
+      padding-left: 50%;
+    }
+  
+    .zikir-table td::before {
+      content: attr(data-label);
+      position: absolute;
+      left: 0;
+      width: 50%;
+      padding-left: 10px;
+      font-weight: bold;
+      text-align: left;
+      white-space: nowrap;
+    }
+  
+    .zikir-table th {
+      display: none; /* Sembunyikan header untuk tampilan mobile */
+    }
+  
+    .zikir-table td {
+      border-bottom: 1px solid #ddd;
+    }
+  }
+  

@@ -1,0 +1,88 @@
+.husna-card {
+    border: 2px solid; /* Increased border width for better visibility */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    background: #fff;
+    width: 100%; /* Ensure the card takes full width of its column */
+    display: flex;
+    flex-direction: column; /* Ensure card content is stacked vertically */
+    height: 100%; /* Ensure the card fills its container */
+}
+
+/* Generate colors for card borders using nth-child */
+.husna-card:nth-child(1) { border-color: #FFDDC1; }
+.husna-card:nth-child(2) { border-color: #FFABAB; }
+.husna-card:nth-child(3) { border-color: #FFC3A0; }
+.husna-card:nth-child(4) { border-color: #B9FBC0; }
+.husna-card:nth-child(5) { border-color: #C5DFF7; }
+.husna-card:nth-child(6) { border-color: #FF677D; }
+.husna-card:nth-child(7) { border-color: #D4A5A5; }
+.husna-card:nth-child(8) { border-color: #392F5A; }
+.husna-card:nth-child(9) { border-color: #5B5B5B; }
+.husna-card:nth-child(10) { border-color: #DCE2D8; }
+.husna-card:nth-child(11) { border-color: #A1C4FD; }
+.husna-card:nth-child(12) { border-color: #B9FBC0; }
+.husna-card:nth-child(13) { border-color: #FDCB82; }
+.husna-card:nth-child(14) { border-color: #D5AAFF; }
+.husna-card:nth-child(15) { border-color: #F7CAC9; }
+.husna-card:nth-child(16) { border-color: #F3C6C9; }
+.husna-card:nth-child(17) { border-color: #F6C4C9; }
+.husna-card:nth-child(18) { border-color: #C1E1C1; }
+.husna-card:nth-child(19) { border-color: #F2A4A8; }
+.husna-card:nth-child(20) { border-color: #B0EAC1; }
+/* Continue pattern for more cards */
+
+.husna-card .card-body {
+    padding: 20px;
+    flex: 1; /* Allow the card body to grow and fill available space */
+}
+
+.husna-card .card-title,
+.husna-card .card-text,
+.husna-arabic {
+    margin: 0; /* Remove default margins */
+}
+
+.husna-card .card-title {
+    font-size: 1.4rem; /* Increase font size */
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.husna-card .card-text {
+    font-size: 1.2rem; /* Increase font size */
+    color: #555;
+}
+
+.husna-arabic {
+    font-family: 'Arial', sans-serif;
+    font-size: 2rem; /* Increase font size */
+    text-align: center;
+    margin-top: 10px;
+}
+
+.husna-icons {
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.icon-heart, .icon-share {
+    cursor: pointer;
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+.icon-heart.loved {
+    color: pink; /* Warna pink saat di-love */
+}
+
+.icon-heart {
+    color: #ddd;
+}
+
+.icon-share {
+    color: #555;
+}

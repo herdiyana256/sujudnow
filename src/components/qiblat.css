@@ -1,0 +1,214 @@
+/* Tampilan Desktop dan Tablet */
+.qiblat-container {
+    display: flex;
+    flex-direction: row; /* Kartu bersebelahan */
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  
+  .card, .info-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    margin: 10px; /* Jarak antara kartu */
+  }
+  
+  .address-input {
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .find-btn, .start-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .find-btn {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .start-btn {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .suggestions-list {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-height: 150px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: white;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+  }
+  
+  .suggestions-list li {
+    padding: 10px;
+    cursor: pointer;
+  }
+  
+  .suggestions-list li:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .compass {
+    position: relative;
+    width: 80vw;
+    height: 80vw;
+    max-width: 360px;
+    max-height: 360px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .compass-circle {
+    position: absolute;
+    width: 90%;
+    height: 90%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: url(https://purepng.com/public/uploads/large/purepng.com-compasscompassinstrumentnavigationcardinal-directionspointsdiagram-1701527842316onq7x.png) center no-repeat;
+    background-size: contain;
+    overflow: hidden;
+  }
+  
+  .kaabah-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-image: url('../img/kabah.jpg');
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+  }
+  
+  .my-point {
+    width: 20%;
+    height: 20%;
+    background: rgb(8, 223, 69);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  }
+  
+  .device-orientation-indicator {
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background: red;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .compass-pointer {
+    position: absolute;
+    width: 2px;
+    height: 50%;
+    background: red;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-90deg);
+  }
+  
+  .compass-pointer:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid red;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  /* Media Queries untuk Tampilan Mobile */
+  @media (max-width: 768px) {
+    .qiblat-container {
+      flex-direction: column; /* Kartu bertumpuk di tampilan mobile */
+      align-items: center; /* Menyelaraskan konten di tengah */
+    }
+  
+    .compass {
+      width: 70vw; /* Atur lebar kompas lebih kecil */
+      height: 70vw; /* Atur tinggi kompas sesuai lebar */
+      max-width: 300px; /* Maksimum lebar kompas */
+      max-height: 300px; /* Maksimum tinggi kompas */
+    }
+    
+    .compass-circle {
+      width: 100%;
+      height: 100%;
+    }
+    
+    .kaabah-image {
+      width: 50px; /* Sesuaikan ukuran gambar Ka'bah untuk versi mobile */
+      height: 50px;
+    }
+    
+    .my-point {
+      width: 25%;
+      height: 25%;
+    }
+  }
+  
+
+
+  .address-input-container {
+    position: relative; /* Membuat container relatif untuk daftar saran */
+  }
+  
+  .suggestions-list {
+    position: absolute;
+    top: 100%; /* Menempatkan daftar saran tepat di bawah input */
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000; /* Pastikan daftar saran berada di atas elemen lainnya */
+    max-height: 200px; /* Batas tinggi daftar saran agar tidak terlalu panjang */
+    overflow-y: auto; /* Scroll jika daftar terlalu panjang */
+  }
+  
+  .suggestions-list li {
+    padding: 8px;
+    cursor: pointer;
+  }
+  
+  .suggestions-list li:hover {
+    background-color: #f0f0f0;
+  }
+  

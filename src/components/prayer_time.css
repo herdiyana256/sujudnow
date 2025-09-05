@@ -1,0 +1,55 @@
+/* prayer_time.css */
+.prayer-time-container {
+    padding: 20px;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    max-width: 600px;
+    width: 100%;
+  }
+  
+  .card-body {
+    padding: 20px;
+  }
+  
+  .card-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+  }
+  
+  .list-group {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .list-group-item {
+    font-size: 1.2rem;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    background-color: #fff;
+    transition: background-color 0.3s;
+  }
+  
+  .list-group-item:nth-child(even) {
+    background-color: #f1f1f1;
+  }
+  
+  .list-group-item strong {
+    color: #007bff;
+  }
+  
+  .list-group-item:hover {
+    background-color: #e9ecef;
+  }
+  

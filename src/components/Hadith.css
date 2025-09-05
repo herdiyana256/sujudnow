@@ -1,0 +1,141 @@
+/* Hadith.css */
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Grid untuk Card */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); /* Memperbesar ukuran card */
+    gap: 1.5rem; /* Jarak antara card */
+}
+
+/* Card */
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px; /* Lebih bulat */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Lebih halus */
+    padding: 20px;
+    background-color: #fff; /* Warna latar card */
+    display: flex;
+    flex-direction: column;
+    min-height: 250px; /* Menjamin card memiliki tinggi minimum */
+    cursor: pointer; /* Menunjukkan bahwa card dapat diklik */
+    transition: transform 0.3s ease; /* Efek transisi */
+}
+
+.card.open {
+    transform: scale(1.05); /* Membesarkan card saat dibuka */
+}
+
+/* Card Title */
+.card-title {
+    font-size: 1.5rem; /* Ukuran font yang lebih besar */
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* Card Text */
+.card-text {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Jumlah baris lebih banyak */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Card Details */
+.card-details {
+    margin-top: 1rem;
+    border-top: 1px solid #ddd;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Button share */
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    display: flex;
+    align-items: center;
+    margin: 0; /* Hilangkan margin di kiri-kanan */
+    flex: 1; /* Memperlebar tombol agar proporsional */
+    text-align: center;
+}
+
+/* Button love */
+.btn-love {
+    background-color: transparent;
+    color: #dc3545;
+    border: 1px solid #dc3545;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0; /* Hilangkan margin di kiri-kanan */
+    flex: 1; /* Memperlebar tombol agar proporsional */
+    text-align: center;
+}
+
+/* Button love saat diklik */
+.btn-love.loved {
+    color: #ff69b4;
+}
+
+.btn-love .love-count {
+    font-size: 0.9rem;
+    margin-left: 5px; /* Mengatur jarak angka */
+}
+
+
+.btn-love .love-count {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    font-size: 0.9rem;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .card-text {
+        -webkit-line-clamp: 5; /* Jumlah baris untuk layar kecil */
+    }
+}
+
+
+/* Bingkai dengan warna yang berbeda */
+.card.border-blue {
+    border: 2px solid #007bff;
+}
+
+.card.border-green {
+    border: 2px solid #28a745;
+}
+
+.card.border-red {
+    border: 2px solid #dc3545;
+}
+
+.card.border-yellow {
+    border: 2px solid #ffc107;
+}
+
+/* Ikon love */
+.btn-love {
+    cursor: pointer;
+    color: #dc3545;
+    font-size: 1.2rem;
+    margin-left: 10px;
+}
+
+.btn-love.loved {
+    color: #ff69b4; /* Warna pink saat diklik */
+}

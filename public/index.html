@@ -1,43 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- Charset and Viewport Settings -->
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    <!-- Title for SEO -->
+    <title>SujudNow - Aplikasi Islami untuk Memperkuat Iman dan Ibadah</title>
+
+    <!-- Meta Tags for SEO -->
+    <meta name="title" content="SujudNow - Aplikasi Islami untuk Memperkuat Iman dan Ibadah" />
+    <meta name="description" content="SujudNow adalah aplikasi Islami yang memudahkan rutinitas ibadah harian dengan fitur seperti jadwal sholat, zikir harian, Al-Qur'an digital, kalkulator zakat, dan kompas kiblat." />
+    
+    <!-- Keywords meta tag dihapus sesuai rekomendasi SEO modern -->
+    
+    <meta name="author" content="HERDIYAN ADAM PUTRA" />
+
+    <!-- Social Media Metadata -->
+    <meta property="og:title" content="SujudNow - Aplikasi Islami untuk Memperkuat Iman dan Ibadah" />
+    <meta property="og:description" content="SujudNow adalah aplikasi Islami yang memudahkan rutinitas ibadah harian dengan fitur seperti jadwal sholat, zikir harian, Al-Qur'an digital, kalkulator zakat, dan kompas kiblat." />
+    <meta property="og:image" content="https://www.sujudnow.netlify.app/img/preview.png" />
+    <meta property="og:url" content="https://www.sujudnow.com" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SujudNow" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SujudNow - Aplikasi Islami untuk Memperkuat Iman dan Ibadah" />
+    <meta name="twitter:description" content="Aplikasi Islami dengan fitur lengkap untuk ibadah harian Anda." />
+    <meta name="twitter:image" content="https://www.sujudnow.netlify.app/img/preview.png" />
+
+    <!-- Mobile App Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-title" content="SujudNow" />
+
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "SujudNow",
+      "operatingSystem": "ANDROID, IOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "Aplikasi Islami dengan fitur lengkap untuk membantu ibadah harian umat Muslim.",
+      "url": "https://www.sujudnow.com",
+      "image": "https://www.sujudnow.com/img/preview.png",
+      "author": {
+        "@type": "Person",
+        "name": "HERDIYAN ADAM PUTRA"
+      }
+    }
+    </script>
+
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Preload Important Resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" />
+    <link href="./lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="./lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="./css/bootstrap.min.css" rel="stylesheet" />
+    <link href="./css/style.css" rel="stylesheet" />
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8753214242742421" crossorigin="anonymous"></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RQJFE3CL2W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-RQJFE3CL2W');
+    </script>
   </head>
+  
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <!-- Noscript Warning -->
+    <noscript>Silakan aktifkan JavaScript untuk menjalankan aplikasi ini.</noscript>
+
+    <!-- Header with H1 -->
+  
+
+    <!-- Google AdSense Ads -->
+    <ins class="adsbygoogle"
+         style="display:block; text-align:center; margin-top:20px;"
+         data-ad-layout="in-article"
+         data-ad-format="fluid"
+         data-ad-client="ca-pub-8753214242742421"
+         data-ad-slot="6358302129"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+
+    <!-- Sidebar Vertical Ad -->
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-8753214242742421"
+         data-ad-slot="3311107000"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+
+    <!-- Multiplex Ad -->
+    <ins class="adsbygoogle"
+         style="display:block; margin-bottom:20px;"
+         data-ad-format="autorelaxed"
+         data-ad-client="ca-pub-8753214242742421"
+         data-ad-slot="9326421830"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+
+    <!-- Main Content Root -->
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+    <!-- JavaScript Libraries -->
+    <script async src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script async src="./lib/wow/wow.min.js"></script>
+    <script async src="./lib/easing/easing.min.js"></script>
+    <script async src="./lib/waypoints/waypoints.min.js"></script>
+    <script async src="./lib/owlcarousel/owl.carousel.min.js"></script>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
+    <!-- Template JavaScript -->
+    <script async src="./js/main.js"></script>
   </body>
 </html>

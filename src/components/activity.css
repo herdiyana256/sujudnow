@@ -1,0 +1,82 @@
+/* activity.css */
+
+/* Container untuk aktivitas */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Pengaturan untuk baris aktivitas */
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  /* Pengaturan untuk card aktivitas */
+  .activity-item {
+    background-color: #ffffff; /* Warna latar belakang putih untuk card */
+    border: 1px solid #dddddd; /* Border abu-abu untuk card */
+    border-radius: 8px; /* Sudut rounded untuk card */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Bayangan untuk efek kedalaman */
+    transition: box-shadow 0.3s ease; /* Transisi untuk efek hover */
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Mengatur tinggi card agar seragam */
+  }
+  
+  /* Efek hover pada card */
+  .activity-item:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Bayangan lebih besar saat hover */
+  }
+  
+  /* Padding dan margin untuk card */
+  .activity-item .p-4 {
+    padding: 1.5rem; /* Padding di dalam card */
+    flex: 1; /* Memastikan konten card mengisi ruang yang tersedia */
+  }
+  
+  /* Pengaturan untuk judul aktivitas */
+  .activity-item h4 {
+    font-size: 1.25rem; /* Ukuran font judul */
+    color: #333333; /* Warna font judul */
+    margin-bottom: 1rem; /* Jarak bawah dari judul */
+  }
+  
+  /* Pengaturan untuk teks deskripsi */
+  .activity-item p {
+    font-size: 1rem; /* Ukuran font deskripsi */
+    color: #666666; /* Warna font deskripsi */
+    margin-bottom: 1rem; /* Jarak bawah dari deskripsi */
+    flex: 1; /* Memastikan teks deskripsi mengisi ruang yang tersedia */
+  }
+  
+  /* Pengaturan untuk tombol */
+  .activity-item .btn-primary {
+    background-color: #007bff; /* Warna latar belakang tombol */
+    border-color: #007bff; /* Warna border tombol */
+    color: #ffffff; /* Warna font tombol */
+    border-radius: 4px; /* Sudut rounded untuk tombol */
+    margin-top: auto; /* Memastikan tombol berada di bagian bawah card */
+  }
+  
+  /* Efek hover pada tombol */
+  .activity-item .btn-primary:hover {
+    background-color: #0056b3; /* Warna latar belakang tombol saat hover */
+    border-color: #004085; /* Warna border tombol saat hover */
+  }
+  
+  /* Pengaturan layout card */
+  @media (min-width: 768px) {
+    .col-md-6 {
+      flex: 0 0 50%; /* Mengatur card untuk mengambil 50% lebar pada ukuran layar menengah */
+      max-width: 50%; /* Maksimal lebar card pada ukuran layar menengah */
+    }
+  }
+  
+  @media (min-width: 992px) {
+    .col-lg-4 {
+      flex: 0 0 33.3333%; /* Mengatur card untuk mengambil 33.3333% lebar pada ukuran layar besar */
+      max-width: 33.3333%; /* Maksimal lebar card pada ukuran layar besar */
+    }
+  }
+  

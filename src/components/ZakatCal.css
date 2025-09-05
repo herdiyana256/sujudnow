@@ -1,0 +1,134 @@
+/* Gaya umum yang sudah ada */
+.main-container {
+  border: 2px solid blue;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 40px auto 20px; /* Tambahkan margin-top agar kalkulator lebih jauh dari garis atas */
+  background-color: #f7faff;
+}
+
+.calculator h1 {
+  text-align: center;
+  color: #333;
+}
+
+.inputs {
+  margin: 20px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.statistics {
+  margin-top: 20px;
+}
+
+.statistics table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.statistics td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.calculator-info-container {
+  border: 1px solid #d3d3d3;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Media Queries untuk Responsivitas */
+@media (max-width: 768px) {
+  .main-container {
+    margin: 20px; /* Mengurangi margin untuk perangkat lebih kecil */
+    padding: 15px; /* Mengurangi padding untuk perangkat lebih kecil */
+  }
+
+  button {
+    padding: 8px 12px; /* Mengurangi padding tombol pada perangkat lebih kecil */
+    margin: 3px; /* Mengurangi margin tombol pada perangkat lebih kecil */
+  }
+
+  .inputs {
+    margin: 15px 0; /* Mengurangi margin pada input */
+  }
+
+  .result {
+    padding: 8px; /* Mengurangi padding pada hasil */
+  }
+
+  .calculator-info-container {
+    padding: 10px; /* Mengurangi padding pada info kalkulator */
+  }
+
+  .statistics td {
+    padding: 6px; /* Mengurangi padding pada sel tabel statistik */
+  }
+}
+
+@media (max-width: 480px) {
+  .main-container {
+    margin: 10px; /* Mengurangi margin untuk perangkat sangat kecil */
+    padding: 10px; /* Mengurangi padding untuk perangkat sangat kecil */
+  }
+
+  button {
+    padding: 6px 10px; /* Mengurangi padding tombol pada perangkat sangat kecil */
+    margin: 2px; /* Mengurangi margin tombol pada perangkat sangat kecil */
+  }
+
+  .inputs {
+    margin: 10px 0; /* Mengurangi margin pada input */
+  }
+
+  .result {
+    padding: 6px; /* Mengurangi padding pada hasil */
+  }
+
+  .calculator-info-container {
+    padding: 8px; /* Mengurangi padding pada info kalkulator */
+  }
+
+  .statistics td {
+    padding: 4px; /* Mengurangi padding pada sel tabel statistik */
+  }
+}
